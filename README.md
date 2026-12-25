@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm MichaelSesame 🪐
 
-<!--
-**MichaelSesame/MichaelSesame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just a dev and a terminal. Database engineer.
 
-Here are some ideas to get you started:
+> Making bits behave. Scala · plants & skiing 🧩 ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `TypeScript & Next.js` · `Go & PostgreSQL` · `Scala` · `Java & Kotlin` · `TypeScript` · `Python & SQL`
+
+### A few things about me
+
+- 🌱 Learning Russian and Norwegian
+- 🗣️ Native Latvian, fluent Arabic
+- 🔭 Currently building a game prototype
+- ⚡ Loves skiing and podcasts
+
+### Curious about
+
+- automation
+- Python
+
+### Currently
+
+- 🔨 Building an open-source library
+- 📍 Around Strasbourg France
